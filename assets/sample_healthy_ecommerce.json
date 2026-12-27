@@ -1,0 +1,44 @@
+{
+  "currency": "USD",
+  "rows": [
+    {
+      "channel": "meta",
+      "sku": "HYDRA-SERUM-30",
+      "revenue": 42000,
+      "refunds": 1260,
+      "cogs": 10500,
+      "shipping": 2100,
+      "fees": 1260,
+      "ad_spend": 10500,
+      "orders": 600,
+      "inventory_units": 900,
+      "daily_velocity": 20
+    },
+    {
+      "channel": "google",
+      "sku": "NIGHT-CREAM-50",
+      "revenue": 31500,
+      "refunds": 945,
+      "cogs": 7875,
+      "shipping": 1575,
+      "fees": 945,
+      "ad_spend": 7000,
+      "orders": 450,
+      "inventory_units": 750,
+      "daily_velocity": 15
+    },
+    {
+      "channel": "email",
+      "sku": "DAILY-CLEANSER",
+      "revenue": 18000,
+      "refunds": 360,
+      "cogs": 4500,
+      "shipping": 900,
+      "fees": 540,
+      "ad_spend": 1800,
+      "orders": 360,
+      "inventory_units": 600,
+      "daily_velocity": 12
+    }
+  ]
+}
